@@ -1,0 +1,8 @@
+{
+  "short_name": "Online Exam",
+  "name": "Online Examination System",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#312e81",
+  "background_color": "#ffffff"
+}
